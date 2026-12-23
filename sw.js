@@ -22,6 +22,7 @@
 // v215: syöttikalakorttiin Havaittu (oma luotain) mallin rinnalle (index.html; tilanne.html vain versio); ei uusia tiedostoja.
 // v216: kaikujen lajiryhmät kausittain ja järvittäin (luotaus.js), Havaittu-rivit kuha-, hauki-, ahven- ja järvilohikorttiin (index.html); tilanne.html vain versio; ei uusia tiedostoja.
 // v217: taimenkorttiin rannan ja selän pintalämpö omasta luotaimesta ja luotaimen rajoitus (index.html, luotaus.js); tilanne.html vain versio; ei uusia tiedostoja.
+// v248 (23.12.2026): Hirvijärven syvyyksistä pois tuplana ollut anturikorjaus 0,25 m (jarvet.js, Beason630wa.html); index.html ja tilanne.html vain versio; ei uusia tiedostoja.
 // v247b (14.11.2026): välimuistin siivous vain uistelututka-alkuisiin (Merilohitutka samassa osoitteessa); ei muita muutoksia.
 // v247: harppausennuste 2027 SYKEn Lappajärven profiileista, El Niño -jälkivuodet (harppausennuste-2027.html; HARPPAUS_TAULUKKO index.html ja Beason630wa.html); tilanne.html vain versio; ei uusia tiedostoja.
 // v246: järvilohi-epäilyt omaksi kerrokseksi kaikilta ajoilta (tallenteet ja tiivistetty muisti, haaleus iän mukaan), isot kaiut kaikki iät (luotaus.js, tilanne.html); index.html vain versio; ei uusia tiedostoja.
@@ -83,7 +84,7 @@
 // VERSIO: kasvata tätä aina kun julkaiset uuden version. Vanha välimuisti siivotaan.
 // Versionumeron kasvatus on se mekanismi joka SIIVOAA vanhan välimuistin,
 // index2.html mukaan lukien. Ilman tätä poisto ei näkyisi puhelimissa.
-const VERSIO = 'uistelututka-v247';
+const VERSIO = 'uistelututka-v248';
 /* v178: sivun omat tiedostot ladataan nimellä tiedosto?v=NNN, jossa NNN on tämän VERSIOn numero.
    index.html:n <script src> -riveissä ja ottiäänen haussa on SAMA numero: kun julkaiset, vaihda
    molemmat. Uusi numero on uusi osoite, joten puhelin ei voi yhdistää uutta sivua vanhaan malliin
